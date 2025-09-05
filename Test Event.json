@@ -1,0 +1,17 @@
+{
+  "action": "create"
+}
+
+
+
+{
+  "action": "start",
+  "instance_id": "i-0123456789abcdef0"
+}
+
+
+{
+  "action": "terminate",
+  "instance_id": "i-0123456789abcdef0"
+}
+
